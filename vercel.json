@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/property-services",
+      "destination": "/services#development-management",
+      "permanent": true
+    },
+    {
+      "source": "/property-services.html",
+      "destination": "/services#development-management",
+      "permanent": true
+    }
+  ]
+}
