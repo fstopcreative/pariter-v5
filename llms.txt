@@ -315,8 +315,9 @@ Corporate & RICS:
 - Health, Safety & Wellbeing Policy — https://pariter.ltd/policy/14_Health_Safety_and_Wellbeing_Policy.pdf
 - Environmental & Waste Management Policy — https://pariter.ltd/policy/15_Environmental_and_Waste_Management_Policy.pdf
 - Sustainable Procurement & Supplier Code of Conduct — https://pariter.ltd/policy/16_Sustainable_Procurement_and_Supplier_Code_of_Conduct_Policy.pdf
-- Carbon Reduction Plan — https://pariter.ltd/policy/17_Carbon_Reduction_Plan_Template.pdf
+- Carbon Reduction Statement — https://pariter.ltd/policy/17_Carbon_Reduction_Statement.pdf
 - Client Money Handling Statement — https://pariter.ltd/policy/18_Client_Money_Handling_Statement_Conditional.pdf
+- AI & Responsible Technology Use — https://pariter.ltd/policy/19_AI_and_Responsible_Technology_Use.pdf
 
 ---
 

@@ -10,6 +10,11 @@
       "source": "/property-services.html",
       "destination": "/services#development-management",
       "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/policy/01_Privacy_Notice.pdf",
+      "permanent": false
     }
   ]
 }
